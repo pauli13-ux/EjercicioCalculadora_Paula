@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "EjercicioCalculadora_Paula/1.0.0": {
+        "runtime": {
+          "EjercicioCalculadora_Paula.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EjercicioCalculadora_Paula/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

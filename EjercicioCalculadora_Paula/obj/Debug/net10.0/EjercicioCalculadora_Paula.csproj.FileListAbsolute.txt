@@ -1,0 +1,14 @@
+C:\dev\mios\MisEjerciciosCSharp\EjercicioCalculadora_Paula\EjercicioCalculadora_Paula\bin\Debug\net10.0\EjercicioCalculadora_Paula.exe
+C:\dev\mios\MisEjerciciosCSharp\EjercicioCalculadora_Paula\EjercicioCalculadora_Paula\bin\Debug\net10.0\EjercicioCalculadora_Paula.deps.json
+C:\dev\mios\MisEjerciciosCSharp\EjercicioCalculadora_Paula\EjercicioCalculadora_Paula\bin\Debug\net10.0\EjercicioCalculadora_Paula.runtimeconfig.json
+C:\dev\mios\MisEjerciciosCSharp\EjercicioCalculadora_Paula\EjercicioCalculadora_Paula\bin\Debug\net10.0\EjercicioCalculadora_Paula.dll
+C:\dev\mios\MisEjerciciosCSharp\EjercicioCalculadora_Paula\EjercicioCalculadora_Paula\bin\Debug\net10.0\EjercicioCalculadora_Paula.pdb
+C:\dev\mios\MisEjerciciosCSharp\EjercicioCalculadora_Paula\EjercicioCalculadora_Paula\obj\Debug\net10.0\EjercicioCalculadora_Paula.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\mios\MisEjerciciosCSharp\EjercicioCalculadora_Paula\EjercicioCalculadora_Paula\obj\Debug\net10.0\EjercicioCalculadora_Paula.AssemblyInfoInputs.cache
+C:\dev\mios\MisEjerciciosCSharp\EjercicioCalculadora_Paula\EjercicioCalculadora_Paula\obj\Debug\net10.0\EjercicioCalculadora_Paula.AssemblyInfo.cs
+C:\dev\mios\MisEjerciciosCSharp\EjercicioCalculadora_Paula\EjercicioCalculadora_Paula\obj\Debug\net10.0\EjercicioCalculadora_Paula.csproj.CoreCompileInputs.cache
+C:\dev\mios\MisEjerciciosCSharp\EjercicioCalculadora_Paula\EjercicioCalculadora_Paula\obj\Debug\net10.0\EjercicioCalculadora_Paula.dll
+C:\dev\mios\MisEjerciciosCSharp\EjercicioCalculadora_Paula\EjercicioCalculadora_Paula\obj\Debug\net10.0\refint\EjercicioCalculadora_Paula.dll
+C:\dev\mios\MisEjerciciosCSharp\EjercicioCalculadora_Paula\EjercicioCalculadora_Paula\obj\Debug\net10.0\EjercicioCalculadora_Paula.pdb
+C:\dev\mios\MisEjerciciosCSharp\EjercicioCalculadora_Paula\EjercicioCalculadora_Paula\obj\Debug\net10.0\EjercicioCalculadora_Paula.genruntimeconfig.cache
+C:\dev\mios\MisEjerciciosCSharp\EjercicioCalculadora_Paula\EjercicioCalculadora_Paula\obj\Debug\net10.0\ref\EjercicioCalculadora_Paula.dll
